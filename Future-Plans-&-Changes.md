@@ -1,6 +1,12 @@
 This page contains a list of future plans on things to implement, change, or do research on. Unless otherwise stated, there is no implied ordering of importance to these.
 
 
+### Rendering
+
+* Custom Samplers
+  * Support sampler types outside of the predefined ones.
+  * Likely just extend the enum with `Custom*`, and provide an interface for describing new samplers.
+
 ### Data Management
 
 * Research/Change  -  Memory Suballocation  -  *High Priority*
